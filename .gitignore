@@ -1,0 +1,11 @@
+.env
+*.sql
+*.zip
+*.xlsx
+occupation_*.txt
+occupation_test_*.txt
+
+# סקריפטי בדיקה והשוואה מקומיים
+compare_*.php
+test_*.php
+process_openai_test3.php
